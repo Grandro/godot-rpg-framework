@@ -38,8 +38,6 @@ func open(p_args):
 		
 		_a_Choices.add_child(instance)
 	
-	_set_choices_font_color.call_deferred(Color.WHITE)
-	
 	show()
 
 func _set_choices_font_color(p_color):
